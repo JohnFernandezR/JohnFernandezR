@@ -19,7 +19,7 @@ Desarrollo · Soporte TI · Ciberseguridad
 
 **Conocimientos**
 - **💻 Desarrollo:** Backend con Java, Spring Boot y Python (también C++). Frontend con Vue.js, React, JS, HTML y CSS.
-- **🛡️ Ciberseguridad:** OSINT aplicado en un proyecto profesional (SpiderFoot, Sherlock, PhoneInfoga), Kali Linux, y Wireshark, Nmap y hacking web a nivel básico.
+- **🛡️ Ciberseguridad:** OSINT aplicado en un proyecto profesional (SpiderFoot, Sherlock, PhoneInfoga), Kali Linux, y Wireshark, Nmap y hacking web a nivel básico y más.
 - **🏗️ APIs y datos:** APIs REST con JWT, PostgreSQL, MariaDB y MySQL.
 
 </td>
