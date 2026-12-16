@@ -1,14 +1,13 @@
-<h1 align="center">Ingeniero Informático</h1>
+<h1 align="center">John Fernández Reyes</h1>
+
 <p align="center">
-Desarrollo  · Ciberseguridad · Hacking Ético
-</p>
-<p align="center">
-<sub>Estudiante de 4to año de Ingeniería en Informática buscando práctica.</sub>
+<b>Estudiante de Ingeniería en Informática (UFRO)</b><br>
+Desarrollo · Soporte TI · Ciberseguridad
 </p>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/JohnFernandezR/JohnFernandezR/main/animacion1.gif" width="600" alt="Animación Cyber" />
-</div>
+<p align="center">
+<sub>Buscando Práctica Inicial (264 horas) · Fundador de <a href="https://alphajtech.cl">AlphaJTech</a></sub>
+</p>
 
 ---
 
@@ -19,18 +18,18 @@ Desarrollo  · Ciberseguridad · Hacking Ético
 <td width="50%">
 
 **Conocimientos**
-- **💻 Desarrollo:** Backend (Java, Spring Boot, Python, C++) y Frontend (Vue.js, JS, HTML, CSS).
-- **🛡️ Ciberseguridad:** Kali Linux, Hacking Ético, OSINT (SpiderFoot, Sherlock, PhoneInfoga,etc), pentesting y auditoría de redes (Wireshark, Nmap).
-- **🏗️ Arquitectura:** Diseño de APIs REST seguras (JWT) y modelado de bases de datos (MySQL, MariaDB).
+- **💻 Desarrollo:** Backend con Java, Spring Boot y Python (también C++). Frontend con Vue.js, React, JS, HTML y CSS.
+- **🛡️ Ciberseguridad:** OSINT aplicado en un proyecto profesional (SpiderFoot, Sherlock, PhoneInfoga), Kali Linux, y Wireshark, Nmap y hacking web a nivel básico.
+- **🏗️ APIs y datos:** APIs REST con JWT, PostgreSQL, MariaDB y MySQL.
 
 </td>
 
 <td width="50%">
 
 **Entorno de trabajo**
-- **⚙️ Infra & DevOps:** Servidores Linux (Apache, DNS, FTP), Arch Linux, Hyprland, Docker, Git/GitFlow, SonarQube.
-- **🔧 Herramientas & Hardware:** Figma, Mantenimiento y diagnóstico técnico de equipos.
-- **🤝 Habilidades:** Resolución de problemas complejos, trabajo colaborativo, disciplina y aprendizaje continuo.
+- **⚙️ Infra & DevOps:** Servidores Linux (Apache, DNS, FTP, correo), Arch Linux, Docker, Git/GitFlow, SonarQube.
+- **🔧 Hardware:** Mantenimiento preventivo y correctivo, diagnóstico y armado de equipos.
+- **🧰 Herramientas:** Figma, ClickUp, Maven.
 
 </td>
 </tr>
@@ -42,12 +41,12 @@ Desarrollo  · Ciberseguridad · Hacking Ético
 
 ### 💻 Desarrollo & Diseño
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,spring,vue,figma&theme=dark" alt="Desarrollo" />
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,spring,vue,react,figma&theme=dark" alt="Desarrollo" />
 </p>
 
-### ⚙️ Infraestructura & DevOps
+### ⚙️ Infraestructura & Datos
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arch,kali,linux,docker,git,mysql&theme=dark" alt="Infraestructura" />
+  <img src="https://skillicons.dev/icons?i=arch,kali,linux,docker,git,postgres,mysql,mariadb&theme=dark" alt="Infraestructura" />
   <br><br>
   <img src="https://img.shields.io/badge/GitFlow-000000?style=for-the-badge&logo=git&logoColor=00ff00" alt="GitFlow" />
   <img src="https://img.shields.io/badge/SonarQube-000000?style=for-the-badge&logo=sonarqube&logoColor=00ff00" alt="SonarQube" />
@@ -57,21 +56,65 @@ Desarrollo  · Ciberseguridad · Hacking Ético
 <p align="center">
   <img src="https://img.shields.io/badge/BlackArch_Linux-000000?style=for-the-badge&logo=archlinux&logoColor=00ff00" alt="BlackArch" />
   <img src="https://img.shields.io/badge/Inteligencia_OSINT-000000?style=for-the-badge&logo=torbrowser&logoColor=00ff00" alt="OSINT" />
-  <img src="https://img.shields.io/badge/Wireshark_&_Nmap-000000?style=for-the-badge&logo=wireshark&logoColor=00ff00" alt="Net Analysis" />
+  <img src="https://img.shields.io/badge/Wireshark_&_Nmap-000000?style=for-the-badge&logo=wireshark&logoColor=00ff00" alt="Wireshark y Nmap" />
 </p>
 
 ---
 
-## 🧪 Experiencia Aplicada
+## 🧪 Proyectos
 
 <table>
 <tr>
 <td width="50%">
 
-### EcoCarbon
-*Estimación de captura de carbono mediante visión artificial.*
+### AlphaJTech
+*Emprendimiento propio: servicio técnico, servidores Linux y desarrollo.*
 
-- Prototipado utilizando Python y TensorFlow.
+- Mantenimiento y reparación de computadores.
+- Administración de servidores Linux y redes.
+- Sitio web propio con panel de administración y reseñas: [alphajtech.cl](https://alphajtech.cl)
+
+</td>
+
+<td width="50%">
+
+### BanduAirlines
+*Plataforma web de aerolínea · Ingeniería de Software · 2026.*
+
+- Líder del módulo Búsqueda y Disponibilidad.
+- API REST con Java 21, Spring Boot y PostgreSQL.
+- Trabajo en equipo con Git, pull requests y commits convencionales.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### GSB: Glienor's Smart Banking
+*Reglas de asociación sobre precios · Ingeniería de Datos · 2026.*
+
+- Dataset de 4,8 GB (años 2021 a 2026).
+- Obtención y preparación de datos en Python y notebooks.
+
+</td>
+
+<td width="50%">
+
+### Servidor VPS "Fauna Araucanía"
+*Configuración y administración de servicios Linux · 2025.*
+
+- Apache, PHP, MariaDB, PowerDNS, vsftpd, Postfix y Dovecot.
+- Dominios, correo y FTP, con documentación técnica.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### EcoCarbon
+*Estimación de captura de carbono mediante visión artificial · 2024.*
+
+- Prototipo en Python y TensorFlow.
 - Detección de vegetación en imágenes.
 - Trabajo en equipo multidisciplinario.
 
@@ -79,29 +122,11 @@ Desarrollo  · Ciberseguridad · Hacking Ético
 
 <td width="50%">
 
-### Servidor VPS "Fauna Araucanía"
-*Configuración y administración de servicios Linux.*
+### Historias Caminadas, Isla Huapi
+*Aplicación web móvil para recorridos guiados · 2025.*
 
-- Despliegue de Apache, PHP y MariaDB.
-- Configuración de DNS, FTP y servidores de correo.
-- Elaboración de documentación técnica detallada.
-
-</td>
-
-</table>
-
----
-
-## 🔐 Enfoque Profesional
-
-<table>
-<tr>
-<td>
-
-- Construcción de soluciones mantenibles y seguras desde el diseño.
-- Auditoría proactiva mediante inteligencia de fuentes abiertas (OSINT).
-- Automatización y administración de servidores en entornos Linux.
-- Integración de buenas prácticas (DevSecOps inicial).
+- Configuración del servidor y desarrollo web.
+- Documentación y organización del equipo en ClickUp.
 
 </td>
 </tr>
@@ -109,50 +134,22 @@ Desarrollo  · Ciberseguridad · Hacking Ético
 
 ---
 
-## 📊 Capacidades y Actividad
+## 🔐 Ciberseguridad
 
-<table>
-<tr>
-<td width="50%">
-
-**Técnicas**
-- Desarrollo Full-Stack.
-- APIs REST & Microservicios.
-- Análisis de vulnerabilidades de red y código.
-- Personalización avanzada de sistemas operativos.
-
-</td>
-
-<td width="50%">
-
-**Profesionales**
-- Resolución de problemas técnicos complejos.
-- Comunicación efectiva y aprendizaje autodidacta.
-- Adaptabilidad a nuevos entornos.
-- Visión emprendedora.
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JohnFernandezR&show_icons=true&bg_color=0a0a0a&title_color=ff0000&text_color=00ff00&icon_color=ff0000&hide_border=true" height="195" alt="Estadísticas" />
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JohnFernandezR&background=0a0a0a&stroke=ff0000&ring=ff0000&fire=ff0000&currStreakNum=00ff00&sideNums=00ff00&currStreakLabel=00ff00&sideLabels=00ff00&dates=00ff00&hide_border=true" height="195" alt="Racha" />
-</div>
+- Colaboración freelance en investigación OSINT para una empresa de ciberseguridad europea (detalles reservados por acuerdo de confidencialidad).
+- Formación continua en HackNet Academy: hacking ético, Linux y redes, OSINT y hacking web.
+- Laboratorios prácticos de OSINT y hacking ético con Kali Linux.
 
 ---
 
-## 📫 Contacto e Idiomas
+## 📫 Contacto
 
 <div align="center">
   <a href="mailto:j.fernandez15@ufromail.cl">
     <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00ff00" alt="Email" />
   </a>
-  <a href="NOTENGO">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00ff00" alt="LinkedIn" />
+  <a href="https://alphajtech.cl">
+    <img src="https://img.shields.io/badge/alphajtech.cl-000000?style=for-the-badge&logo=cloudflare&logoColor=00ff00" alt="Sitio web" />
   </a>
 </div>
 <br>
