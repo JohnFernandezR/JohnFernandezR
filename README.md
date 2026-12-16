@@ -137,7 +137,7 @@ Desarrollo · Soporte TI · Ciberseguridad
 ## 🔐 Ciberseguridad
 
 - Colaboración freelance en investigación OSINT para una empresa de ciberseguridad europea (detalles reservados por acuerdo de confidencialidad).
-- Formación continua en HackNet Academy: hacking ético, Linux y redes, OSINT y hacking web.
+- Formación continua en HackNet Academy: hacking ético, Linux y redes, OSINT y hacking web y más.
 - Laboratorios prácticos de OSINT y hacking ético con Kali Linux.
 
 ---
